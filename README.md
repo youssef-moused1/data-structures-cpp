@@ -1,6 +1,6 @@
 # data-structures-cpp
 
-Small C++ libraries and demo programs that I wrote by hand while following the C++ courses of the Programming Advices roadmap (Mohamed Abu Hadhoud). This is coursework for learning, not production code: there is no error handling beyond what the exercises needed, and there is no build system.
+Small C++ libraries and demo programs that I wrote by hand while learning C++ and data structures. This is coursework for learning, not production code: there is no error handling beyond what the exercises needed, and there is no build system.
 
 Each header has a matching `demo_*.cpp` file with a `main()` that exercises it. The files include each other by plain file name, so to compile a demo, put the headers it uses in the same folder (or add the other folder to the include path). `clsQueueLine.h` and its demo use `clsDate.h` from `utilities`.
 
